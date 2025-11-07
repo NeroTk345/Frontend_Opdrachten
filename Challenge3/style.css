@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  position: relative;
+  width: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgb(255, 0, 0);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  height: 100px;
+}
+
+#menu-icon {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  display: none;
+}
+
+.navbar {
+  display: flex;
+}
+
+.navbar a {
+  color: #000;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+/* Dropdown basis */
+.dropdown {
+  position: relative;
+}
+
+.dropdown {
+  display: inline-block; /* laat hem zich gedragen als een link */
+}
+
+.dropbtn {
+  color: #000;
+  text-decoration: none;
+  display: inline-block; /* zelfde als .navbar a */
+  width: 100%;           /* pakt in mobiel de volle breedte */
+  text-align: center;    /* netjes in het midden */
+}
+
+.dropdown-content {
+  display: none;        /* verborgen standaard */
+  flex-direction: column;
+  background-color: rgb(190, 183, 183);
+  border-bottom: 1px solid black;
+  margin-top: 5px;      /* beetje ruimte onder Services */
+}
+
+.dropdown-content a {
+  padding: 0.5rem;
+  border-bottom: 1px solid black;
+  color: #000;
+}
+
+.dropdown.open .dropdown-content {
+  display: flex; /* tonen bij klik */
+}
+
+/* --- Mobiel menu --- */
+@media(max-width:700px) {
+  #menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 30%;
+    background-color: rgba(255,255,255,0.9);
+    border: 1px solid black;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+  .navbar a {
+    text-align: center;
+    border-bottom: 1px solid black;
+    margin: 3px 0;
+  }
+
+  .dropdown-content {
+    position: relative; /* belangrijk: geen absolute, zodat hij alles naar beneden duwt */
+    border: none;
+    margin: 0;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+  }
+
+  .dropdown-content a {
+    border-bottom: 1px solid black;
+    margin: 5px 0;
+    text-align: center;
+  }
+}
+
+@media(max-width:600px) {
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255,255,255,0.9);
+    border: 1px solid black;
+  }
+
+    .navbar a {
+    text-align: left;
+  }
+
+  .mobile-down {
+    height: 150px;
+  }
+}
+
+@media(max-width:500px) {
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: rgba(255,255,255,0.9);
+    border: 1px solid black;
+  }
+
+  .navbar a {
+    text-align: center;
+  }
+
+  .mobile-up {
+    height: 150px;
+  }
+}
