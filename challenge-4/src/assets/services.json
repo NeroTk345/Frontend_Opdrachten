@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Marketing",
+    "description": "Boost your brand's online presence with our comprehensive marketing service. From SEO to social media, we've got you covered. Contact us today!",
+    "icon": "marketing.svg"
+  },
+  {
+    "id": 2,
+    "title": "Consultancy",
+    "description": "Maximize your marketing potential with our expert consultancy service. From strategy to execution, we'll help you achieve your business goals.",
+    "icon": "consultancy.svg"
+  },
+  {
+    "id": 3,
+    "title": "Effective",
+    "description": "Our marketing service delivers results. From increased brand awareness to higher conversion rates, we'll help take your business to the next level.",
+    "icon": "effective.svg"
+  },
+  {
+    "id": 4,
+    "title": "Strategy",
+    "description": "Through targeted campaigns and data-driven insights, our main marketing strategy ensures maximum ROI for your business. Let's get started!",
+    "icon": "strategy.svg"
+  },
+  {
+    "id": 5,
+    "title": "Agile",
+    "description": "Our agile marketing methodology allows us to pivot quickly and adapt to changing market conditions, ensuring your brand stays ahead of the competition.",
+    "icon": "agile.svg"
+  },
+  {
+    "id": 6,
+    "title": "Support",
+    "description": "Our support service is available 24/7 to address any questions or concerns you may have. We're here to support your marketing success.",
+    "icon": "support.svg"
+  }
+]
