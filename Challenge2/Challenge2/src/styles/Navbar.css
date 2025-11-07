@@ -1,0 +1,39 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #F2F2F2;
+  padding: 5px 1rem;  
+  display: flex;
+  align-items: center; 
+  justify-content: space-between;
+  height: 50px;
+  margin: 0;
+}
+
+
+.logo a {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #b4b4b4;
+  text-decoration: none;
+  display: flex;
+  align-items: center; 
+  height: 100%;
+}
+
+.hamburger {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  cursor: pointer;
+  gap: 3px;
+  height: 100%;
+}
+
+.hamburger span {
+  width: 22px;    
+  height: 3px;   
+  background: #0008a2;
+  border-radius: 2px;
+}
